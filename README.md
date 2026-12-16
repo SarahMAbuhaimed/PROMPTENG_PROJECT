@@ -2,6 +2,7 @@
 
 **رفع الإنتاجية بالذكاء الاصطناعي** - [مستودع أكاديمية سدايا (SDAIA Academy)](https://github.com/SDAIAAcademy)
 
+https://ai.studio/apps/80c962c4-19a6-48a2-b4b6-5acc81c797f2
 ---
 
 ## 1. المهمة وخط الأساس
